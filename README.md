@@ -1,4 +1,4 @@
-# David Shtoyunda
+# David Shtoiunda
 
 **IAM Security · Authorization Testing · Boundary Matrices** 🛡️
 
